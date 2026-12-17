@@ -1,0 +1,6 @@
+{
+  "name": "INSPIRA AI",
+  "description": "Bangun Karakter, Wujudkan Impian. Generator poster motivasi personal berbasis AI yang mengubah foto pribadi dan tema motivasi bebas menjadi poster visual berkualitas premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
